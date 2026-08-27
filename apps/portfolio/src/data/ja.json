@@ -1,0 +1,91 @@
+{
+  "nav": {
+    "profile": "プロフィール",
+    "qualifications": "資格・スキル",
+    "works": "ワークス",
+    "contact": "お問い合わせ"
+  },
+  "hero": {
+    "eyebrow": "Software Engineer / C# Developer",
+    "title": "経験を礎に、\n次の技術へ。",
+    "description": "約10年間、C#を中心としたソフトウェア開発に携わってきました。これまでの経験を生かしながら、現在はAIやクラウドなどの新しい技術領域に挑戦しています。",
+    "primary": "経歴を見る",
+    "secondary": "お問い合わせ"
+  },
+  "stats": [
+    { "value": "10+", "label": "設計から始め、運用保守まで多く経験する" },
+    { "value": "C# / .NET", "label": "多様なフレームワーク開発経験" },
+    { "value": "AI / Cloud", "label": "次の技術領域にキャリアアップ" }
+  ],
+  "profile": {
+    "index": "01 — PROFILE",
+    "title": "堅実な開発経験と、\n学び続ける姿勢。",
+    "description": "Chiuです！C#/.Netを中心して業務システムを１０年ほど開発してきました。SESとして業務を携わりました。その後、AIやクラウドエンジンニアとして新しい業務開発を挑戦していき、市場の変化に対応できるようなエンジニアに目指します。\nよろしくお願いいたします。"
+  },
+  "skills": [
+    {
+      "title": "Full Stack Development",
+      "detail": "C# / .NETを中心とした、多層的なWebアプリケーション開発。"
+    },
+    { "title": "English", "detail": "英語でチームを指揮、プロジェクトをダイレクト。" },
+    {
+      "title": "AI / Cloud Platform",
+      "detail": "AWS、Azureを中心に、クラウドネイティブな設計と運用を挑戦。"
+    }
+  ],
+  "qualificationsSection": {
+    "index": "02 — QUALIFICATIONS",
+    "title": "資格とスキルを、次の価値へ。",
+    "description": "これまでの実務で培った専門性と、現在取り組んでいる学習領域を紹介します。資格情報は取得内容に合わせて差し替えられます。"
+  },
+  "qualifications": [
+    {
+      "category": "CLOUD",
+      "title": "AWS SAA",
+      "detail": "AWSクラウド構造についての深い知識とケース運用"
+    },
+    {
+      "category": "CLOUD",
+      "title": "Azure Fundamentals",
+      "detail": "Azureのサービスの基礎知識や３年のハンズオン経験"
+    },
+    {
+      "category": "LANGUAGE",
+      "title": "TOEIC 700",
+      "detail": "英語能力を活かし、社内コミュニケーションや社外との連携"
+    },
+    {
+      "category": "LANGUAGE",
+      "title": "JLPT N1",
+      "detail": "日本語でチームのコミュニケーション、顧客の対応"
+    }
+  ],
+  "worksSection": {
+    "index": "03 — WORKS",
+    "title": "経験を、成果に変える。",
+    "description": "以下は構成確認用のサンプルです。実際のプロジェクト情報に差し替えて運用できます。"
+  },
+  "works": [
+    {
+      "title": "CRMシステム／ERPシステム",
+      "description": "製造業や団体保険など、さまざまな業種でCRMとERPの統合を実現。",
+      "tags": ["C#", ".NET", "SQL Server"]
+    },
+    {
+      "title": "サードパーティーの連携運用",
+      "description": "HubSpotやZapierなどの外部サービスと連携するアプリケーションを開発。",
+      "tags": ["C#", ".NET"]
+    },
+    {
+      "title": "クラウド移行検証",
+      "description": "既存アプリケーションのデータ移行を評価し、移行戦略を立案。",
+      "tags": ["Azure", "PowerShell"]
+    }
+  ],
+  "contact": {
+    "index": "04 — CONTACT",
+    "title": "一緒に働く機会について、\nぜひお話しください。",
+    "description": "採用・プロジェクトに関するご連絡をお待ちしています。",
+    "button": "メールを送る"
+  }
+}

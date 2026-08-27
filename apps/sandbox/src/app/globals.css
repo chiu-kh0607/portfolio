@@ -1,0 +1,18 @@
+:root { color-scheme: dark; --bg: #0a0c10; --panel: #11151c; --text: #e8edf7; --dim: #8a93a3; --electric: #8dfcce; --line: #29303b; }
+* { box-sizing: border-box; }
+body { min-height: 100vh; margin: 0; background: radial-gradient(circle at 80% 10%, #17213b 0, transparent 28%), var(--bg); color: var(--text); font-family: Arial, sans-serif; }
+main { width: min(1100px, calc(100% - 40px)); margin-inline: auto; padding: 72px 0 100px; }
+header { min-height: 55vh; display: flex; flex-direction: column; justify-content: center; border-bottom: 1px solid var(--line); }
+.kicker, .experiment span { color: var(--electric); font-family: monospace; font-size: .75rem; letter-spacing: .18em; }
+h1 { margin: 10px 0; font-size: clamp(4rem, 15vw, 10rem); line-height: .9; letter-spacing: -.07em; }
+.intro { max-width: 520px; color: var(--dim); font-size: 1.1rem; line-height: 1.7; }
+section { padding-top: 64px; }
+h2 { margin-bottom: 30px; color: var(--dim); font-family: monospace; font-size: .8rem; font-weight: 400; letter-spacing: .16em; text-transform: uppercase; }
+.experiment { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; padding: 40px; border: 1px solid var(--line); background: color-mix(in srgb, var(--panel) 85%, transparent); }
+.experiment h3 { margin: 12px 0 8px; font-size: 2rem; }
+.experiment p { max-width: 420px; margin: 0; color: var(--dim); line-height: 1.6; }
+.counter { display: flex; justify-content: space-between; align-items: center; gap: 24px; padding: 28px; border-radius: 8px; background: #090b0f; }
+.counter output { font-family: monospace; font-size: clamp(3rem, 8vw, 6rem); color: var(--electric); }
+.counter button { width: 48px; height: 48px; margin-left: 8px; border: 1px solid var(--line); border-radius: 50%; background: transparent; color: var(--text); font-size: 1.4rem; cursor: pointer; }
+.counter button:hover { border-color: var(--electric); color: var(--electric); }
+@media (max-width: 700px) { main { padding-top: 32px; } .experiment { grid-template-columns: 1fr; padding: 28px; } }

@@ -1,0 +1,57 @@
+{
+  "nav": {
+    "profile": "個人簡介",
+    "qualifications": "資格與技能",
+    "works": "作品",
+    "contact": "聯絡"
+  },
+  "hero": {
+    "eyebrow": "Software Engineer / C# Developer",
+    "title": "以經驗為基礎，\n迎接下一項技術。",
+    "description": "我擁有近十年的 C# 軟件開發經驗。建基於過往累積的能力，目前正積極挑戰人工智能及雲端技術等新領域。",
+    "primary": "查看簡介",
+    "secondary": "聯絡我"
+  },
+  "stats": [
+    { "value": "10+", "label": "從系統設計到營運維護的豐富經驗" },
+    { "value": "C# / .NET", "label": "具備多種框架的開發經驗" },
+    { "value": "AI / Cloud", "label": "向新技術領域持續拓展職涯" }
+  ],
+  "profile": {
+    "index": "01 — PROFILE",
+    "title": "穩健的開發經驗，\n持續學習的態度。",
+    "description": "我是 Chiu！過去約十年一直以 C#／.NET 為核心開發企業系統，亦曾以 SES 工程師身份參與不同專案。未來希望挑戰人工智能及雲端工程相關的應用程式開發，並成為能夠靈活應對市場變化的工程師。\n多謝瀏覽我的作品集。"
+  },
+  "skills": [
+    { "title": "Full Stack Development", "detail": "以 C#／.NET 為核心的多層式 Web 應用程式開發。" },
+    { "title": "English", "detail": "運用英語帶領團隊，並推動專案順利進行。" },
+    { "title": "AI / Cloud Platform", "detail": "以 AWS、Azure 為核心，持續挑戰雲端原生架構設計及營運。" }
+  ],
+  "qualificationsSection": {
+    "index": "02 — QUALIFICATIONS",
+    "title": "將資格與技能轉化為未來價值。",
+    "description": "介紹從過往實務經驗累積的專業能力，以及目前持續學習的技術領域。"
+  },
+  "qualifications": [
+    { "category": "CLOUD", "title": "AWS SAA", "detail": "深入理解 AWS 雲端架構及不同應用場景的實際運作。" },
+    { "category": "CLOUD", "title": "Azure Fundamentals", "detail": "具備 Azure 服務的基礎知識及三年實際操作經驗。" },
+    { "category": "LANGUAGE", "title": "TOEIC 700", "detail": "運用英語能力支援公司內部溝通及對外協作。" },
+    { "category": "LANGUAGE", "title": "JLPT N1", "detail": "以日語進行團隊溝通及客戶應對。" }
+  ],
+  "worksSection": {
+    "index": "03 — WORKS",
+    "title": "將經驗轉化為成果。",
+    "description": "以下為版面示例，可按需要替換成實際的專案資料。"
+  },
+  "works": [
+    { "title": "CRM／ERP 系統", "description": "於製造業、團體保險等不同產業實現 CRM 與 ERP 系統整合。", "tags": ["C#", ".NET", "SQL Server"] },
+    { "title": "第三方服務整合", "description": "開發與 HubSpot、Zapier 等外部服務整合的應用程式。", "tags": ["C#", ".NET"] },
+    { "title": "雲端遷移評估", "description": "評估現有應用程式的資料遷移，並制定遷移策略。", "tags": ["Azure", "PowerShell"] }
+  ],
+  "contact": {
+    "index": "04 — CONTACT",
+    "title": "期待與你討論\n合作的機會。",
+    "description": "歡迎就職位或專案機會與我聯絡。",
+    "button": "傳送電郵"
+  }
+}

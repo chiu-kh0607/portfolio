@@ -1,0 +1,21 @@
+services:
+  portfolio:
+    build:
+      context: .
+      dockerfile: Dockerfile.portfolio
+    ports:
+      - "3000:3000"
+
+  blog:
+    build:
+      context: .
+      dockerfile: Dockerfile.blog
+    ports:
+      - "3001:3000"
+
+  sandbox:
+    build:
+      context: .
+      dockerfile: Dockerfile.sandbox
+    ports:
+      - "3002:3000"

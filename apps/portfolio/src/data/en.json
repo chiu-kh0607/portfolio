@@ -1,0 +1,57 @@
+{
+  "nav": {
+    "profile": "Profile",
+    "qualifications": "Qualifications & Skills",
+    "works": "Works",
+    "contact": "Contact"
+  },
+  "hero": {
+    "eyebrow": "Software Engineer / C# Developer",
+    "title": "Built on experience.\nReady for what’s next.",
+    "description": "I have nearly ten years of experience developing software with C#. Building on that foundation, I am now taking on new challenges in AI and cloud technologies.",
+    "primary": "View profile",
+    "secondary": "Get in touch"
+  },
+  "stats": [
+    { "value": "10+", "label": "Extensive experience from design through operations and maintenance" },
+    { "value": "C# / .NET", "label": "Development experience across a wide range of frameworks" },
+    { "value": "AI / Cloud", "label": "Advancing my career into emerging technology fields" }
+  ],
+  "profile": {
+    "index": "01 — PROFILE",
+    "title": "Reliable engineering.\nA commitment to learning.",
+    "description": "I’m Chiu. I have around ten years of experience developing business systems, primarily with C# and .NET, including project assignments as an SES engineer. I am now taking on new application development challenges in AI and cloud engineering, with the goal of becoming an engineer who can adapt to changes in the market.\nThank you for visiting my portfolio."
+  },
+  "skills": [
+    { "title": "Full Stack Development", "detail": "Multi-tier web application development centered on C# and .NET." },
+    { "title": "English", "detail": "Leading teams and driving projects through professional communication in English." },
+    { "title": "AI / Cloud Platform", "detail": "Building expertise in cloud-native design and operations, with a focus on AWS and Azure." }
+  ],
+  "qualificationsSection": {
+    "index": "02 — QUALIFICATIONS",
+    "title": "Turning qualifications and skills into future value.",
+    "description": "An overview of the expertise developed through professional experience and the areas I am currently studying."
+  },
+  "qualifications": [
+    { "category": "CLOUD", "title": "AWS SAA", "detail": "In-depth knowledge of AWS cloud architecture and practical use cases." },
+    { "category": "CLOUD", "title": "Azure Fundamentals", "detail": "Foundational knowledge of Azure services and three years of hands-on experience." },
+    { "category": "LANGUAGE", "title": "TOEIC 700", "detail": "Applying English proficiency to internal communication and external collaboration." },
+    { "category": "LANGUAGE", "title": "JLPT N1", "detail": "Supporting team communication and customer relations in Japanese." }
+  ],
+  "worksSection": {
+    "index": "03 — WORKS",
+    "title": "Turning experience into outcomes.",
+    "description": "The following projects are sample content and can be replaced with detailed project information."
+  },
+  "works": [
+    { "title": "CRM / ERP Systems", "description": "Delivered CRM and ERP integrations across industries including manufacturing and group insurance.", "tags": ["C#", ".NET", "SQL Server"] },
+    { "title": "Third-party Integrations", "description": "Developed applications integrating external services such as HubSpot and Zapier.", "tags": ["C#", ".NET"] },
+    { "title": "Cloud Migration Assessment", "description": "Evaluated data migration for existing applications and developed migration strategies.", "tags": ["Azure", "PowerShell"] }
+  ],
+  "contact": {
+    "index": "04 — CONTACT",
+    "title": "Let’s talk about\nworking together.",
+    "description": "I welcome conversations about career and project opportunities.",
+    "button": "Send an email"
+  }
+}
